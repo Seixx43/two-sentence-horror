@@ -1,0 +1,1 @@
+The smart speaker whispered my name at 3 in the morning, in my own voice. I live alone, and I never taught it my name.
